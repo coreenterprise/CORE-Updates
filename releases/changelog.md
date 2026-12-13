@@ -65,7 +65,7 @@ Foco: otimização do Windows com segurança, reversibilidade e baixo consumo de
 
 | Arquivo | Tamanho | SHA-256 |
 |---|---:|---|
-| CORE-3.1.0-win-x64.zip | 73146384 bytes | `91e44be8a641e1c285bffa96844b12d472e200ab79c151f2905630557ed9d631` || CORE-Setup-3.1.0.exe | 216829401 bytes | `aefe56d80fa50a7200d078baf17f86a181e3f62c55447fabd603d4052583b754` |
+| CORE-3.1.0-win-x64.zip | 73146407 bytes | `60ac46d2c2b7f80b798691c85fbe02a7b314ed90b1c554b5b7e01c7f8f128200` || CORE-Setup-3.1.0.exe | 216825305 bytes | `e892ef3afb8d1a2f4651fa0c079a263873e0b0f8c2194bad55bf1c068b35cc06` |
 
 ## Instalação
 
