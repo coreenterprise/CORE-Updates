@@ -1,4 +1,4 @@
-﻿# CORE-Updates
+# CORE-Updates
 
 Repositório oficial de distribuição do CORE. Aqui ficam **somente** manifesto, notas,
 documentação e pacotes compilados. Nenhum código-fonte do CORE é publicado neste repositório.
