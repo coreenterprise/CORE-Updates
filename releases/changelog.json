@@ -1,0 +1,21 @@
+{
+    "product":  "CORE",
+    "version":  "3.1.1",
+    "previous_version":  "3.1.1",
+    "release_date":  "2026-12-13",
+    "added":  [
+
+              ],
+    "fixed":  [
+                  "**Instalador:** o botão **Voltar** na etapa de escolha do destino da instalação não funcionava — ele mantinha o usuário na mesma tela. Agora ele retorna corretamente à tela de Termos de Uso, permitindo navegar normalmente entre as etapas."
+              ],
+    "improved":  [
+
+                 ],
+    "other":  [
+
+              ],
+    "notes":  "# CORE V3 — versão 3.1.1\n\nCorreção de manutenção sobre a versão 3.1.0.\n\n## Correção\n\n- **Instalador:** o botão **Voltar** na etapa de escolha do destino da instalação não funcionava — ele mantinha o usuário na mesma tela. Agora ele retorna corretamente à tela de Termos de Uso, permitindo navegar normalmente entre as etapas.\n\n## Demais alterações\n\nNenhuma. Todas as funcionalidades da versão 3.1.0 foram preservadas, incluindo o instalador visual preto/vermelho, a animação vetorial, a logo oficial, o progresso real de cópia, a desinstalação que preserva `%LocalAppData%\\CORE`, o login Discord com PKCE, os perfis de jogos, a Central de Recuperação e o atualizador automático.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 147 aprovados, 0 falhas.\n- Navegação do instalador validada por automação: Boas-vindas → Termos → Destino → **Voltar** → Termos.\n\nAtualização recomendada para todos os usuários da versão 3.1.0.",
+    "complete":  true,
+    "generated_at":  "2026-12-13T14:44:38.5139284Z"
+}
