@@ -1,4 +1,4 @@
-﻿# Sistema de atualizações do CORE
+# Sistema de atualizações do CORE
 
 O manifesto `manifest.json` é a fonte da verdade. O CORE compara `version` com a versão
 do assembly instalado usando comparação semver-like. `assets` lista os arquivos publicados
