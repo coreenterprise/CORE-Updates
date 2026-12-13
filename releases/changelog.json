@@ -1,21 +1,30 @@
 {
     "product":  "CORE",
-    "version":  "3.1.1",
-    "previous_version":  "3.1.1",
-    "release_date":  "2026-12-13",
+    "version":  "3.1.0",
+    "previous_version":  "",
+    "release_date":  "2026-12-12",
     "added":  [
-
+                  "Perfis de otimização para **MTA:SA e GTA San Andreas**, atuando nas opções existentes de `coreconfig.xml`.",
+                  "Perfil para **Free Fire em emuladores**, com orientações de CPU, memória e resolução para PCs mais fracos.",
+                  "Perfis **Básico** e **Potato** para os jogos compatíveis; o Potato prioriza FPS com redução controlada da qualidade visual.",
+                  "**Instalador próprio do CORE**, com identidade visual preta e vermelha e etapas organizadas.",
+                  "**Atualizações automáticas integradas ao GitHub**, com verificação de SHA-256 e substituição segura dos arquivos."
               ],
     "fixed":  [
-                  "**Instalador:** o botão **Voltar** na etapa de escolha do destino da instalação não funcionava — ele mantinha o usuário na mesma tela. Agora ele retorna corretamente à tela de Termos de Uso, permitindo navegar normalmente entre as etapas."
+                  "Corrigidos problemas das versões anteriores na execução das otimizações.",
+                  "Corrigidos problemas de interface que prejudicavam a navegação e a leitura dos controles."
               ],
     "improved":  [
-
+                     "Ajustes gerais nas otimizações e maior estabilidade do aplicativo.",
+                     "Experiência de uso mais organizada, com confirmações claras e registro das alterações.",
+                     "Melhor desempenho em computadores com hardware limitado, especialmente com o perfil Potato."
                  ],
     "other":  [
-
+                  "Build Release concluído sem erros.",
+                  "Testes automatizados aprovados.",
+                  "instalador validado por instalação e desinstalação."
               ],
-    "notes":  "# CORE V3 — versão 3.1.1\n\nCorreção de manutenção sobre a versão 3.1.0.\n\n## Correção\n\n- **Instalador:** o botão **Voltar** na etapa de escolha do destino da instalação não funcionava — ele mantinha o usuário na mesma tela. Agora ele retorna corretamente à tela de Termos de Uso, permitindo navegar normalmente entre as etapas.\n\n## Demais alterações\n\nNenhuma. Todas as funcionalidades da versão 3.1.0 foram preservadas, incluindo o instalador visual preto/vermelho, a animação vetorial, a logo oficial, o progresso real de cópia, a desinstalação que preserva `%LocalAppData%\\CORE`, o login Discord com PKCE, os perfis de jogos, a Central de Recuperação e o atualizador automático.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 147 aprovados, 0 falhas.\n- Navegação do instalador validada por automação: Boas-vindas → Termos → Destino → **Voltar** → Termos.\n\nAtualização recomendada para todos os usuários da versão 3.1.0.",
+    "notes":  "# CORE V3 — versão 3.1.0\n\nVersão de marco do CORE V3, centrada em perfis de jogos, instalador próprio e atualizações automáticas.\n\n## Novidades\n\n- Perfis de otimização para **MTA:SA e GTA San Andreas**, atuando nas opções existentes de `coreconfig.xml`.\n- Perfil para **Free Fire em emuladores**, com orientações de CPU, memória e resolução para PCs mais fracos.\n- Perfis **Básico** e **Potato** para os jogos compatíveis; o Potato prioriza FPS com redução controlada da qualidade visual.\n- **Instalador próprio do CORE**, com identidade visual preta e vermelha e etapas organizadas.\n- **Atualizações automáticas integradas ao GitHub**, com verificação de SHA-256 e substituição segura dos arquivos.\n\n## Correções\n\n- Corrigidos problemas das versões anteriores na execução das otimizações.\n- Corrigidos problemas de interface que prejudicavam a navegação e a leitura dos controles.\n\n## Melhorias\n\n- Ajustes gerais nas otimizações e maior estabilidade do aplicativo.\n- Experiência de uso mais organizada, com confirmações claras e registro das alterações.\n- Melhor desempenho em computadores com hardware limitado, especialmente com o perfil Potato.\n\n## Verificação\n\n- Build Release concluído sem erros.\n- Testes automatizados aprovados.\n- instalador validado por instalação e desinstalação.\n",
     "complete":  true,
-    "generated_at":  "2026-12-13T14:44:38.5139284Z"
+    "generated_at":  "2026-12-13T15:24:29.2342189Z"
 }
