@@ -1,9 +1,30 @@
-{
-  "product": "CORE",
-  "version": "0.0.0",
-  "channel": "stable",
-  "description": "Sistema de atualizações do CORE",
-  "release_url": "",
-  "download_url": "",
-  "sha256": ""
+﻿{
+    "product":  "CORE",
+    "version":  "3.1.0",
+    "channel":  "stable",
+    "releaseDate":  "2026-12-13",
+    "description":  "Atualização do CORE 3.1.0",
+    "release_url":  "https://github.com/coreenterprise/CORE-Updates/releases/tag/v3.1.0",
+    "download_url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.0/CORE-3.1.0-win-x64.zip",
+    "sha256":  "91e44be8a641e1c285bffa96844b12d472e200ab79c151f2905630557ed9d631",
+    "notes":  "# CORE V3 — versão 3.1.0 (primeira versão pública)\n\nPrimeira versão pública do CORE V3. Windows 10 e 11, x64, .NET 8 self-contained.\nFoco: otimização do Windows com segurança, reversibilidade e baixo consumo de recursos.\n\n## O que o CORE faz\n\n- **Dashboard:** CPU, memória, rede e histórico com leitura real do sistema.\n- **Otimizações:** catálogo com nível de risco explícito, confirmação, auditoria, verificação de estado e reversão quando possível.\n- **Central de Recuperação:** desfazer alterações, gerenciar pontos de restauração e restaurar quarentena. Fica acessível dentro de Otimizações e também no menu lateral.\n- **Limpeza inteligente:** prévia antes de agir; arquivos são movidos para quarentena com mapa de origem e podem ser devolvidos ao caminho exato. Esvaziar lixeira exige confirmação extra.\n- **Hardware e Processos:** sensores, unidades e os processos que mais consomem memória; gerenciador de inicialização.\n- **Segurança / Privacidade:** ações de telemetria, serviços e configurações do Windows com backup e auditoria.\n- **Configurações:** aparência (preto/grafite com vermelho), efeitos, desempenho do próprio CORE (Essencial / Equilibrado / Dinâmico / Personalizado), monitor na barra de tarefas, idioma pt-BR/en-US e opção de fechar completamente o aplicativo.\n\n## Recursos Plus\n\n- **Debloat avançado** com prévia e remoção segura de apps pré-instalados.\n- **Segundo Plano Inteligente** e **Modo Jogo Automático** com limites configuráveis.\n- **Perfis de otimização para jogos:** GTA V, EA SPORTS FC 26, Roblox, Minecraft Java, Minecraft Bedrock, MTA:SA / GTA San Andreas e Free Fire. Perfis **Básico** e **Potato**; o Potato sempre pede confirmação.\n- Jogos com anti-cheat nunca têm arquivos do jogo alterados; ações manuais são apenas exibidas, nunca simuladas.\n- As otimizações só escrevem chaves/nós que **já existem**; detects jogos abertos e pede para fechá-los antes de editar configuração; faz backup com nome único e gravação atômica.\n\n## Conta e planos\n\n- Login pelo Discord com OAuth2 Authorization Code + **PKCE S256**, sem Client Secret, retorno em `http://127.0.0.1/callback`.\n- Token criptografado com DPAPI do usuário, fora de `settings.json`.\n- Plus é concedido somente após verificação do cargo no servidor oficial; a cada 10 minutos o cargo é revalidado e o Plus é removido automaticamente se o cargo deixar de existir.\n- Sem internet ou com falha na API, o app continua em **Basic** sem apagar a conta. O login Google permanece desativado na interface.\n\n## Atualizador\n\n- Consulta ao manifesto público por HTTPS, comparação de versão, download com progresso e cancelamento.\n- **Integridade verificada por SHA-256** antes de instalar; manifestos sem hash válido são bloqueados.\n- Extração protegida contra *zip-slip*; `CORE-Updater.exe` substitui arquivos com o CORE fechado, mantém journal, backup e restauração se algo falhar.\n- Corrigido o bug que comparava o hash do ZIP com o do executável e impedia toda atualização real.\n\n## Instalador\n\n- Instalador visual próprio do CORE, em preto e vermelho, com a logo oficial transparente e animação vetorial leve criada em código (sem imagens externas).\n- Todas as etapas — abertura, termos, destino, progresso e conclusão — usam o mesmo tema, com contraste correto e rolagem funcional.\n- O progresso reflete os **bytes realmente copiados**. O pacote Inno Setup roda em modo silencioso; a desinstalação preserva `%LocalAppData%\\CORE` e remove as chaves de registro criadas.\n\n## Qualidade e verificação\n\n- Build Release da solução: 0 erros.\n- Testes automatizados: **147 aprovados, 0 falhas**.\n- Instalador testado por instalação e desinstalação silenciosas no Windows 11.\n- Correções de segurança: backup preservado mesmo em execução parcial, restauração em ordem inversa, serviços do Windows e Explorer sempre reiniciados após limpeza, confirmação extra para ações irreversíveis, três controles de interface corrigidos e vazamento de handlers eliminado.\n\n## Limitações conhecidas\n\n- A execução no **Windows 10** não foi validada neste ambiente (disponível apenas Windows 11); o alvo de build é `net8.0-windows` e o instalador declara suporte a Windows 10/11.\n- O instalador **não possui assinatura digital**; o Windows SmartScreen pode exibir aviso na primeira execução.\n- Os perfis de jogos não foram aplicados em instalações reais de jogos neste ambiente; a validação foi de código e testes automatizados.\n- IDs de servidor/cargo do Discord e a URL do manifesto são configurações públicas, não segredos; a publicação exige token apenas na máquina de desenvolvimento.",
+    "compatibility":  "Windows 10/11 (x64)",
+    "mandatory":  false,
+    "size":  73146384,
+    "assets":  [
+                   {
+                       "name":  "CORE-3.1.0-win-x64.zip",
+                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.0/CORE-3.1.0-win-x64.zip",
+                       "sha256":  "91e44be8a641e1c285bffa96844b12d472e200ab79c151f2905630557ed9d631",
+                       "size":  73146384,
+                       "kind":  "package"
+                   },
+                   {
+                       "name":  "CORE-Setup-3.1.0.exe",
+                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.0/CORE-Setup-3.1.0.exe",
+                       "sha256":  "aefe56d80fa50a7200d078baf17f86a181e3f62c55447fabd603d4052583b754",
+                       "size":  216829401,
+                       "kind":  "installer"
+                   }
+               ]
 }
