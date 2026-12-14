@@ -1,29 +1,29 @@
 {
     "product":  "CORE",
-    "version":  "3.1.1",
+    "version":  "3.1.2",
     "channel":  "stable",
     "releaseDate":  "2026-12-14",
-    "description":  "Atualização do CORE 3.1.1",
-    "release_url":  "https://github.com/coreenterprise/CORE-Updates/releases/tag/v3.1.1",
-    "download_url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.1/CORE-3.1.1-win-x64.zip",
-    "sha256":  "a82a3255ab5b7cdeb48c3b5f35ac80867e75f3cea18f038a6e57efab4ce179b1",
-    "notes":  "# CORE V3 — versão 3.1.1\n\nAtualização de manutenção sobre a versão 3.1.0.\n\n## Correções\n\n- **Instalador:** o botão **Voltar** na etapa de escolha do destino não funcionava e mantinha o usuário na mesma tela. Agora retorna corretamente aos Termos de Uso.\n- **Travamentos do CORE:** otimizações que varriam processos, liam `MainModule`, calculavam hashes ou gravavam relatórios passaram a executar fora da thread de interface, eliminando a perda de resposta durante a execução.\n- **Comandos sem fim:** `winget`, `sfc`, `DISM`, `chkdsk`, `defrag`, `net`, `sc`, `bcdedit` e comandos com prompt de elevação agora têm limite de tempo. Se excederem, o processo é encerrado e uma falha clara é exibida, sem deixar o CORE preso.\n\n## Melhorias\n\n- Botão **Cancelar** disponível durante a execução de uma otimização, com tokens de cancelamento repassados aos comandos quando seguro.\n- Interface permanece responsiva desde o início até o fim de qualquer otimização.\n- Limites de tempo distintos por tipo de operação: 2 minutos para comandos comuns, 5 para `winget` e 15 para verificações longas do sistema.\n- Nenhuma otimização foi removida e o comportamento de cada uma foi preservado.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.\n- Teste real de timeout: comando longo encerrado em menos de 5 segundos com mensagem de falha.\n- Navegação do instalador validada por automação: Boas-vindas → Termos → Destino → **Voltar** → Termos.\n\nAtualização recomendada para todos os usuários da versão 3.1.0.",
+    "description":  "Atualização do CORE 3.1.2",
+    "release_url":  "https://github.com/coreenterprise/CORE-Updates/releases/tag/v3.1.2",
+    "download_url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.2/CORE-3.1.2-win-x64.zip",
+    "sha256":  "a3ece8dbada14f3573ee72bc9d0d9be94cc389e4938ef43f4f2943b587e0fd9c",
+    "notes":  "# CORE V3 — versão 3.1.2\n\nCorreção de estabilidade sobre a versão 3.1.1.\n\n## Correções\n\n- **Travamentos do CORE:** otimizações que varriam processos, liam `MainModule`, calculavam hashes ou gravavam relatórios passaram a executar fora da thread de interface. O CORE continua respondendo durante a execução.\n- **Comandos sem fim:** `winget`, `sfc`, `DISM`, `chkdsk`, `defrag`, `net`, `sc`, `bcdedit` e operações com prompt de elevação agora têm limite de tempo. Ao exceder, o processo é encerrado e uma falha clara é exibida.\n\n## Melhorias\n\n- Botão **Cancelar** disponível durante a execução de uma otimização, com tokens de cancelamento repassados aos comandos quando seguro.\n- Limites de tempo por tipo de operação: 2 minutos para comandos comuns, 5 minutos para `winget` e 15 minutos para verificações longas do sistema.\n- Uso de execução assíncrona sem alterar o objetivo, o risco ou a reversibilidade de nenhuma otimização.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.\n- Teste real de timeout: comando longo encerrado em menos de 5 segundos com mensagem de falha.\n\nNenhuma funcionalidade foi removida; Central de Recuperação, planos Basic/Plus e atualizador automático permanecem intactos.",
     "compatibility":  "Windows 10/11 (x64)",
     "mandatory":  false,
-    "size":  73147342,
+    "size":  73147370,
     "assets":  [
                    {
-                       "name":  "CORE-3.1.1-win-x64.zip",
-                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.1/CORE-3.1.1-win-x64.zip",
-                       "sha256":  "a82a3255ab5b7cdeb48c3b5f35ac80867e75f3cea18f038a6e57efab4ce179b1",
-                       "size":  73147342,
+                       "name":  "CORE-3.1.2-win-x64.zip",
+                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.2/CORE-3.1.2-win-x64.zip",
+                       "sha256":  "a3ece8dbada14f3573ee72bc9d0d9be94cc389e4938ef43f4f2943b587e0fd9c",
+                       "size":  73147370,
                        "kind":  "package"
                    },
                    {
-                       "name":  "CORE-Setup-3.1.1.exe",
-                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.1/CORE-Setup-3.1.1.exe",
-                       "sha256":  "b1e5145f14734c8f375ea3945f899fb326560ceb4f8805b8c93ef757a334ff7b",
-                       "size":  216825305,
+                       "name":  "CORE-Setup-3.1.2.exe",
+                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v3.1.2/CORE-Setup-3.1.2.exe",
+                       "sha256":  "7d8f9e8ec2e3a12808e0f48ba1943e058865d08e25b4cf4ccbc961ea64737668",
+                       "size":  216829401,
                        "kind":  "installer"
                    }
                ]
