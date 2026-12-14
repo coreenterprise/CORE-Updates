@@ -1,32 +1,30 @@
-# CORE 3.1.3
+# CORE 3.1.4
 
 Data: 2026-12-14
 
 ## Novidades e correções
 
-# CORE V3 — versão 3.1.3
+# CORE V3 — versão 3.1.4
 
-Correção do atualizador automático.
+Correção do instalador em computadores com conta padrão.
 
 ## Correções
 
-- **Atualização interrompida:** o `CORE-Updater.exe` roda dentro da pasta de instalação e mantinha os DLLs de runtime (`clrjit.dll`, `coreclr.dll` e similares) abertos. Ao tentar substituí-los, a cópia falhava e o atualizador restaurava o backup, fazendo o CORE continuar na versão anterior.
-- Agora o atualizador ignora com segurança somente os arquivos de runtime em uso — eles são equivalentes entre versões — e conclui a substituição dos arquivos do aplicativo.
-- Após a atualização, a verificação de versão passa a reconhecer corretamente a nova versão instalada.
+- O instalador agora solicita permissão de administrador ao ser aberto, evitando falhas silenciosas ao gravar em `Arquivos de Programas`.
+- Quando a instalação interna falha, o erro exibido passa a incluir o código de saída e os detalhes do log, em vez de uma mensagem genérica.
+- O log completo do instalador é salvo em `%LocalAppData%\CORE\installer-error.log` para diagnóstico.
 
 ## Verificação
 
 - Build Release: 0 erros.
 - Testes automatizados: 148 aprovados, 0 falhas.
-- Teste real de atualização com `clrjit.dll` travado: instalação concluída e arquivos do aplicativo substituídos.
-
-Nenhuma funcionalidade foi removida. Central de Recuperação, planos Basic/Plus e notificações automáticas permanecem intactos.
+- Instalador gerado com manifesto de elevação e log ativado.
 
 ## Arquivos
 
 | Arquivo | Tamanho | SHA-256 |
 |---|---:|---|
-| CORE-3.1.3-win-x64.zip | 73148170 bytes | `68551ccc014ac95c2ceaece6beaff5ca3bd80cf26e25c9186079156d829cc027` || CORE-Setup-3.1.3.exe | 216821209 bytes | `6b741b8794499c104a815cbf30e92c55af88137dce09b034fae959eecd9f853c` |
+| CORE-3.1.4-win-x64.zip | 73148163 bytes | `2cd13d9887da6c3fe4709dafa56093e38997ac758ecfdc6e44b3c0ee302aa0bc` || CORE-Setup-3.1.4.exe | 216817113 bytes | `4bd4afdabd6b5bfe00014e2066d741f5a531369a45b4c6f095dcae2ccee2f1e3` |
 
 ## Instalação
 
