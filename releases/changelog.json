@@ -1,30 +1,26 @@
 {
     "product":  "CORE",
     "version":  "3.1.1",
-    "previous_version":  "",
-    "release_date":  "2026-12-12",
+    "previous_version":  "3.1.1",
+    "release_date":  "2026-12-14",
     "added":  [
-                  "Perfis de otimização para **MTA:SA e GTA San Andreas**, atuando nas opções existentes de `coreconfig.xml`.",
-                  "Perfil para **Free Fire em emuladores**, com orientações de CPU, memória e resolução para PCs mais fracos.",
-                  "Perfis **Básico** e **Potato** para os jogos compatíveis; o Potato prioriza FPS com redução controlada da qualidade visual.",
-                  "**Instalador próprio do CORE**, com identidade visual preta e vermelha e etapas organizadas.",
-                  "**Atualizações automáticas integradas ao GitHub**, com verificação de SHA-256 e substituição segura dos arquivos."
+
               ],
     "fixed":  [
-                  "Corrigidos problemas das versões anteriores na execução das otimizações.",
-                  "Corrigidos problemas de interface que prejudicavam a navegação e a leitura dos controles."
+                  "**Instalador:** o botão **Voltar** na etapa de escolha do destino não funcionava e mantinha o usuário na mesma tela. Agora retorna corretamente aos Termos de Uso.",
+                  "**Travamentos do CORE:** otimizações que varriam processos, liam `MainModule`, calculavam hashes ou gravavam relatórios passaram a executar fora da thread de interface, eliminando a perda de resposta durante a execução.",
+                  "**Comandos sem fim:** `winget`, `sfc`, `DISM`, `chkdsk`, `defrag`, `net`, `sc`, `bcdedit` e comandos com prompt de elevação agora têm limite de tempo. Se excederem, o processo é encerrado e uma falha clara é exibida, sem deixar o CORE preso."
               ],
     "improved":  [
-                     "Ajustes gerais nas otimizações e maior estabilidade do aplicativo.",
-                     "Experiência de uso mais organizada, com confirmações claras e registro das alterações.",
-                     "Melhor desempenho em computadores com hardware limitado, especialmente com o perfil Potato."
+                     "Botão **Cancelar** disponível durante a execução de uma otimização, com tokens de cancelamento repassados aos comandos quando seguro.",
+                     "Interface permanece responsiva desde o início até o fim de qualquer otimização.",
+                     "Limites de tempo distintos por tipo de operação: 2 minutos para comandos comuns, 5 para `winget` e 15 para verificações longas do sistema.",
+                     "Nenhuma otimização foi removida e o comportamento de cada uma foi preservado."
                  ],
     "other":  [
-                  "Build Release concluído sem erros.",
-                  "Testes automatizados aprovados.",
-                  "instalador validado por instalação e desinstalação."
+
               ],
-    "notes":  "# CORE V3 — versão 3.1.0\n\nVersão de marco do CORE V3, centrada em perfis de jogos, instalador próprio e atualizações automáticas.\n\n## Novidades\n\n- Perfis de otimização para **MTA:SA e GTA San Andreas**, atuando nas opções existentes de `coreconfig.xml`.\n- Perfil para **Free Fire em emuladores**, com orientações de CPU, memória e resolução para PCs mais fracos.\n- Perfis **Básico** e **Potato** para os jogos compatíveis; o Potato prioriza FPS com redução controlada da qualidade visual.\n- **Instalador próprio do CORE**, com identidade visual preta e vermelha e etapas organizadas.\n- **Atualizações automáticas integradas ao GitHub**, com verificação de SHA-256 e substituição segura dos arquivos.\n\n## Correções\n\n- Corrigidos problemas das versões anteriores na execução das otimizações.\n- Corrigidos problemas de interface que prejudicavam a navegação e a leitura dos controles.\n\n## Melhorias\n\n- Ajustes gerais nas otimizações e maior estabilidade do aplicativo.\n- Experiência de uso mais organizada, com confirmações claras e registro das alterações.\n- Melhor desempenho em computadores com hardware limitado, especialmente com o perfil Potato.\n\n## Verificação\n\n- Build Release concluído sem erros.\n- Testes automatizados aprovados.\n- instalador validado por instalação e desinstalação.\n",
+    "notes":  "# CORE V3 — versão 3.1.1\n\nAtualização de manutenção sobre a versão 3.1.0.\n\n## Correções\n\n- **Instalador:** o botão **Voltar** na etapa de escolha do destino não funcionava e mantinha o usuário na mesma tela. Agora retorna corretamente aos Termos de Uso.\n- **Travamentos do CORE:** otimizações que varriam processos, liam `MainModule`, calculavam hashes ou gravavam relatórios passaram a executar fora da thread de interface, eliminando a perda de resposta durante a execução.\n- **Comandos sem fim:** `winget`, `sfc`, `DISM`, `chkdsk`, `defrag`, `net`, `sc`, `bcdedit` e comandos com prompt de elevação agora têm limite de tempo. Se excederem, o processo é encerrado e uma falha clara é exibida, sem deixar o CORE preso.\n\n## Melhorias\n\n- Botão **Cancelar** disponível durante a execução de uma otimização, com tokens de cancelamento repassados aos comandos quando seguro.\n- Interface permanece responsiva desde o início até o fim de qualquer otimização.\n- Limites de tempo distintos por tipo de operação: 2 minutos para comandos comuns, 5 para `winget` e 15 para verificações longas do sistema.\n- Nenhuma otimização foi removida e o comportamento de cada uma foi preservado.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.\n- Teste real de timeout: comando longo encerrado em menos de 5 segundos com mensagem de falha.\n- Navegação do instalador validada por automação: Boas-vindas → Termos → Destino → **Voltar** → Termos.\n\nAtualização recomendada para todos os usuários da versão 3.1.0.",
     "complete":  true,
-    "generated_at":  "2026-12-13T15:24:29.2342189Z"
+    "generated_at":  "2026-12-14T00:52:48.9343949Z"
 }
