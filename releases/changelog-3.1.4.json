@@ -1,0 +1,23 @@
+{
+    "product":  "CORE",
+    "version":  "3.1.4",
+    "previous_version":  "3.1.3",
+    "release_date":  "2026-12-14",
+    "added":  [
+
+              ],
+    "fixed":  [
+                  "O instalador agora solicita permissão de administrador ao ser aberto, evitando falhas silenciosas ao gravar em `Arquivos de Programas`.",
+                  "Quando a instalação interna falha, o erro exibido passa a incluir o código de saída e os detalhes do log, em vez de uma mensagem genérica.",
+                  "O log completo do instalador é salvo em `%LocalAppData%\\CORE\\installer-error.log` para diagnóstico."
+              ],
+    "improved":  [
+
+                 ],
+    "other":  [
+
+              ],
+    "notes":  "# CORE V3 — versão 3.1.4\n\nCorreção do instalador em computadores com conta padrão.\n\n## Correções\n\n- O instalador agora solicita permissão de administrador ao ser aberto, evitando falhas silenciosas ao gravar em `Arquivos de Programas`.\n- Quando a instalação interna falha, o erro exibido passa a incluir o código de saída e os detalhes do log, em vez de uma mensagem genérica.\n- O log completo do instalador é salvo em `%LocalAppData%\\CORE\\installer-error.log` para diagnóstico.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.\n- Instalador gerado com manifesto de elevação e log ativado.",
+    "complete":  true,
+    "generated_at":  "2026-12-14T04:14:07.5779609Z"
+}
