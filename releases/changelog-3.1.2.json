@@ -1,0 +1,24 @@
+{
+    "product":  "CORE",
+    "version":  "3.1.2",
+    "previous_version":  "3.1.1",
+    "release_date":  "2026-12-14",
+    "added":  [
+
+              ],
+    "fixed":  [
+                  "**Travamentos do CORE:** otimizações que varriam processos, liam `MainModule`, calculavam hashes ou gravavam relatórios passaram a executar fora da thread de interface. O CORE continua respondendo durante a execução.",
+                  "**Comandos sem fim:** `winget`, `sfc`, `DISM`, `chkdsk`, `defrag`, `net`, `sc`, `bcdedit` e operações com prompt de elevação agora têm limite de tempo. Ao exceder, o processo é encerrado e uma falha clara é exibida."
+              ],
+    "improved":  [
+                     "Botão **Cancelar** disponível durante a execução de uma otimização, com tokens de cancelamento repassados aos comandos quando seguro.",
+                     "Limites de tempo por tipo de operação: 2 minutos para comandos comuns, 5 minutos para `winget` e 15 minutos para verificações longas do sistema.",
+                     "Uso de execução assíncrona sem alterar o objetivo, o risco ou a reversibilidade de nenhuma otimização."
+                 ],
+    "other":  [
+
+              ],
+    "notes":  "# CORE V3 — versão 3.1.2\n\nCorreção de estabilidade sobre a versão 3.1.1.\n\n## Correções\n\n- **Travamentos do CORE:** otimizações que varriam processos, liam `MainModule`, calculavam hashes ou gravavam relatórios passaram a executar fora da thread de interface. O CORE continua respondendo durante a execução.\n- **Comandos sem fim:** `winget`, `sfc`, `DISM`, `chkdsk`, `defrag`, `net`, `sc`, `bcdedit` e operações com prompt de elevação agora têm limite de tempo. Ao exceder, o processo é encerrado e uma falha clara é exibida.\n\n## Melhorias\n\n- Botão **Cancelar** disponível durante a execução de uma otimização, com tokens de cancelamento repassados aos comandos quando seguro.\n- Limites de tempo por tipo de operação: 2 minutos para comandos comuns, 5 minutos para `winget` e 15 minutos para verificações longas do sistema.\n- Uso de execução assíncrona sem alterar o objetivo, o risco ou a reversibilidade de nenhuma otimização.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.\n- Teste real de timeout: comando longo encerrado em menos de 5 segundos com mensagem de falha.\n\nNenhuma funcionalidade foi removida; Central de Recuperação, planos Basic/Plus e atualizador automático permanecem intactos.",
+    "complete":  true,
+    "generated_at":  "2026-12-14T01:12:31.0120210Z"
+}
