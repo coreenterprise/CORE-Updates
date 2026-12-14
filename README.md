@@ -5,11 +5,11 @@ documentação e pacotes compilados. Nenhum código-fonte do CORE é publicado n
 
 ## Versão mais recente
 
-- Versão: **3.1.1**
+- Versão: **3.1.2**
 - Data: **2026-12-14**
 - Manifesto: `manifest.json`
-- Download: `releases/download/v3.1.1/CORE-3.1.1-win-x64.zip`
-- SHA-256: `a82a3255ab5b7cdeb48c3b5f35ac80867e75f3cea18f038a6e57efab4ce179b1`
+- Download: `releases/download/v3.1.2/CORE-3.1.2-win-x64.zip`
+- SHA-256: `a3ece8dbada14f3573ee72bc9d0d9be94cc389e4938ef43f4f2943b587e0fd9c`
 
 ## Como funciona
 
