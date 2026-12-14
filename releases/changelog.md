@@ -1,30 +1,30 @@
-# CORE 3.1.4
+# CORE 3.1.5
 
 Data: 2026-12-14
 
 ## Novidades e correções
 
-# CORE V3 — versão 3.1.4
+# CORE V3 — versão 3.1.5
 
-Correção do instalador em computadores com conta padrão.
+Correção definitiva da atualização automática.
 
 ## Correções
 
-- O instalador agora solicita permissão de administrador ao ser aberto, evitando falhas silenciosas ao gravar em `Arquivos de Programas`.
-- Quando a instalação interna falha, o erro exibido passa a incluir o código de saída e os detalhes do log, em vez de uma mensagem genérica.
-- O log completo do instalador é salvo em `%LocalAppData%\CORE\installer-error.log` para diagnóstico.
+- O atualizador também mantinha `CORE-Updater.dll` aberto dentro da pasta de instalação. Esse arquivo passou a ser ignorado com segurança durante a substituição, junto com os DLLs de runtime.
+- A falha que fazia o atualizador restaurar o backup e deixar o CORE na versão anterior foi eliminada.
+- Rodapé da interface: o texto fixo `v3` foi substituído pela versão real instalada (por exemplo, `v3.1.5`).
 
 ## Verificação
 
 - Build Release: 0 erros.
 - Testes automatizados: 148 aprovados, 0 falhas.
-- Instalador gerado com manifesto de elevação e log ativado.
+- Teste real com `clrjit.dll` e `CORE-Updater.dll` travados: atualização concluída e arquivos do aplicativo substituídos.
 
 ## Arquivos
 
 | Arquivo | Tamanho | SHA-256 |
 |---|---:|---|
-| CORE-3.1.4-win-x64.zip | 73148163 bytes | `2cd13d9887da6c3fe4709dafa56093e38997ac758ecfdc6e44b3c0ee302aa0bc` || CORE-Setup-3.1.4.exe | 216817113 bytes | `4bd4afdabd6b5bfe00014e2066d741f5a531369a45b4c6f095dcae2ccee2f1e3` |
+| CORE-3.1.5-win-x64.zip | 73148185 bytes | `c01707c65c38e0560e413110a3fde8cee63cd793add6484be4fa542b337b11c3` || CORE-Setup-3.1.5.exe | 216829401 bytes | `6edcdacd0d6bb1cf5b9705a0570bb8b5d938aa2dd062cb5c8b2fdc34c2ed316d` |
 
 ## Instalação
 
