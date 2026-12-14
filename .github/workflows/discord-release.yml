@@ -5,10 +5,14 @@ name: Notificar nova versão do CORE no Discord
 on:
   release:
     types: [published]
+  # Gatilho principal: disparado por Publish-Release.ps1 DEPOIS do upload dos ativos.
+  repository_dispatch:
+    types: [core-release-published]
+  # Manual: apenas para testar versões já publicadas.
   workflow_dispatch:
     inputs:
       version:
-        description: 'Versão já publicada para testar (ex.: 3.1.1)'
+        description: 'Versão já publicada para testar (ex.: 3.1.2)'
         required: true
         type: string
 
@@ -16,7 +20,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: discord-release-${{ github.event.release.tag_name || inputs.version }}
+  group: discord-release-${{ github.event.release.tag_name || github.event.client_payload.version || inputs.version }}
   cancel-in-progress: false
 
 jobs:
@@ -31,9 +35,12 @@ jobs:
         with:
           script: |
             const tagFromEvent = context.payload.release && context.payload.release.tag_name;
+            const dispatched = context.payload.client_payload && context.payload.client_payload.version;
             const version = tagFromEvent
               ? String(tagFromEvent).replace(/^v/, '')
-              : String(process.env.INPUT_VERSION || '').trim().replace(/^v/, '');
+              : dispatched
+                ? String(dispatched).trim().replace(/^v/, '')
+                : String(process.env.INPUT_VERSION || '').trim().replace(/^v/, '');
             const tag = tagFromEvent || `v${version}`;
 
             if (!version) {
@@ -53,7 +60,8 @@ jobs:
             // Aguarda o ZIP e o instalador existirem na Release antes de avisar.
             let publishedRelease = null;
             let releaseAssets = [];
-            for (let attempt = 0; attempt < 12; attempt++) {
+            // Uploads grandes (instalador ~217 MB) podem levar mais de 6 minutos.
+            for (let attempt = 0; attempt < 60; attempt++) {
               try {
                 const { data } = await github.rest.repos.getReleaseByTag({ ...repo, tag });
                 publishedRelease = data;
@@ -64,7 +72,7 @@ jobs:
               } catch (error) {
                 if (error.status !== 404) throw error;
               }
-              core.info(`Aguardando ativos da ${tag} (${attempt + 1}/12)...`);
+              core.info(`Aguardando ativos da ${tag} (${attempt + 1}/60)...`);
               await sleep(30000);
             }
 
