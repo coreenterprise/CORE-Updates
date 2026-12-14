@@ -1,0 +1,23 @@
+{
+    "product":  "CORE",
+    "version":  "3.1.5",
+    "previous_version":  "3.1.4",
+    "release_date":  "2026-12-14",
+    "added":  [
+
+              ],
+    "fixed":  [
+                  "O atualizador também mantinha `CORE-Updater.dll` aberto dentro da pasta de instalação. Esse arquivo passou a ser ignorado com segurança durante a substituição, junto com os DLLs de runtime.",
+                  "A falha que fazia o atualizador restaurar o backup e deixar o CORE na versão anterior foi eliminada.",
+                  "Rodapé da interface: o texto fixo `v3` foi substituído pela versão real instalada (por exemplo, `v3.1.5`)."
+              ],
+    "improved":  [
+
+                 ],
+    "other":  [
+
+              ],
+    "notes":  "# CORE V3 — versão 3.1.5\n\nCorreção definitiva da atualização automática.\n\n## Correções\n\n- O atualizador também mantinha `CORE-Updater.dll` aberto dentro da pasta de instalação. Esse arquivo passou a ser ignorado com segurança durante a substituição, junto com os DLLs de runtime.\n- A falha que fazia o atualizador restaurar o backup e deixar o CORE na versão anterior foi eliminada.\n- Rodapé da interface: o texto fixo `v3` foi substituído pela versão real instalada (por exemplo, `v3.1.5`).\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.\n- Teste real com `clrjit.dll` e `CORE-Updater.dll` travados: atualização concluída e arquivos do aplicativo substituídos.",
+    "complete":  true,
+    "generated_at":  "2026-12-14T04:42:23.8607376Z"
+}
