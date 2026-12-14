@@ -1,37 +1,32 @@
-# CORE 3.1.2
+# CORE 3.1.3
 
 Data: 2026-12-14
 
 ## Novidades e correções
 
-# CORE V3 — versão 3.1.2
+# CORE V3 — versão 3.1.3
 
-Correção de estabilidade sobre a versão 3.1.1.
+Correção do atualizador automático.
 
 ## Correções
 
-- **Travamentos do CORE:** otimizações que varriam processos, liam `MainModule`, calculavam hashes ou gravavam relatórios passaram a executar fora da thread de interface. O CORE continua respondendo durante a execução.
-- **Comandos sem fim:** `winget`, `sfc`, `DISM`, `chkdsk`, `defrag`, `net`, `sc`, `bcdedit` e operações com prompt de elevação agora têm limite de tempo. Ao exceder, o processo é encerrado e uma falha clara é exibida.
-
-## Melhorias
-
-- Botão **Cancelar** disponível durante a execução de uma otimização, com tokens de cancelamento repassados aos comandos quando seguro.
-- Limites de tempo por tipo de operação: 2 minutos para comandos comuns, 5 minutos para `winget` e 15 minutos para verificações longas do sistema.
-- Uso de execução assíncrona sem alterar o objetivo, o risco ou a reversibilidade de nenhuma otimização.
+- **Atualização interrompida:** o `CORE-Updater.exe` roda dentro da pasta de instalação e mantinha os DLLs de runtime (`clrjit.dll`, `coreclr.dll` e similares) abertos. Ao tentar substituí-los, a cópia falhava e o atualizador restaurava o backup, fazendo o CORE continuar na versão anterior.
+- Agora o atualizador ignora com segurança somente os arquivos de runtime em uso — eles são equivalentes entre versões — e conclui a substituição dos arquivos do aplicativo.
+- Após a atualização, a verificação de versão passa a reconhecer corretamente a nova versão instalada.
 
 ## Verificação
 
 - Build Release: 0 erros.
 - Testes automatizados: 148 aprovados, 0 falhas.
-- Teste real de timeout: comando longo encerrado em menos de 5 segundos com mensagem de falha.
+- Teste real de atualização com `clrjit.dll` travado: instalação concluída e arquivos do aplicativo substituídos.
 
-Nenhuma funcionalidade foi removida; Central de Recuperação, planos Basic/Plus e atualizador automático permanecem intactos.
+Nenhuma funcionalidade foi removida. Central de Recuperação, planos Basic/Plus e notificações automáticas permanecem intactos.
 
 ## Arquivos
 
 | Arquivo | Tamanho | SHA-256 |
 |---|---:|---|
-| CORE-3.1.2-win-x64.zip | 73147370 bytes | `a3ece8dbada14f3573ee72bc9d0d9be94cc389e4938ef43f4f2943b587e0fd9c` || CORE-Setup-3.1.2.exe | 216829401 bytes | `7d8f9e8ec2e3a12808e0f48ba1943e058865d08e25b4cf4ccbc961ea64737668` |
+| CORE-3.1.3-win-x64.zip | 73148170 bytes | `68551ccc014ac95c2ceaece6beaff5ca3bd80cf26e25c9186079156d829cc027` || CORE-Setup-3.1.3.exe | 216821209 bytes | `6b741b8794499c104a815cbf30e92c55af88137dce09b034fae959eecd9f853c` |
 
 ## Instalação
 
