@@ -1,11 +1,9 @@
 name: Notificar nova versão do CORE no Discord
 
-# Gatilho: Release publicada (evento real de publicação), não push.
-# Assim documentação, testes e arquivos temporários não geram notificação.
+# Gatilho único: Publish-Release.ps1 dispara DEPOIS do upload dos ativos.
+# O evento release:published foi removido porque disparava uma segunda mensagem
+# (duplicata) antes/ao mesmo tempo que o upload terminava.
 on:
-  release:
-    types: [published]
-  # Gatilho principal: disparado por Publish-Release.ps1 DEPOIS do upload dos ativos.
   repository_dispatch:
     types: [core-release-published]
   # Manual: apenas para testar versões já publicadas.
@@ -156,4 +154,4 @@ jobs:
               content: Buffer.from(marker).toString('base64'),
               branch: 'main'
             });
-            core.info(`Notificação de ${tag} enviada ao Discord com sucesso.`);
+            core.info(`Notificação de ${tag} enviada ao Discord com sucesso. ID da mensagem: ${response.id}`);
