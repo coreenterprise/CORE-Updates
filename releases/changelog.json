@@ -1,15 +1,15 @@
 {
     "product":  "CORE",
-    "version":  "3.1.5",
-    "previous_version":  "3.1.4",
-    "release_date":  "2026-12-14",
+    "version":  "3.1.6",
+    "previous_version":  "3.1.5",
+    "release_date":  "2026-12-15",
     "added":  [
-
+                  "Botão **Comprar Core Plus** na aba Conta, dentro do card “Plano ativo”, mantendo o layout atual.",
+                  "Ao clicar, o navegador abre a autorização do Discord; após autorizar a conta, o fluxo existente do backend direciona ao Mercado Livre para a compra.",
+                  "O parâmetro `state` da autorização passa a ser gerado de forma aleatória e segura a cada clique, sem valor fixo ou vazio."
               ],
     "fixed":  [
-                  "O atualizador também mantinha `CORE-Updater.dll` aberto dentro da pasta de instalação. Esse arquivo passou a ser ignorado com segurança durante a substituição, junto com os DLLs de runtime.",
-                  "A falha que fazia o atualizador restaurar o backup e deixar o CORE na versão anterior foi eliminada.",
-                  "Rodapé da interface: o texto fixo `v3` foi substituído pela versão real instalada (por exemplo, `v3.1.5`)."
+
               ],
     "improved":  [
 
@@ -17,7 +17,7 @@
     "other":  [
 
               ],
-    "notes":  "# CORE V3 — versão 3.1.5\n\nCorreção definitiva da atualização automática.\n\n## Correções\n\n- O atualizador também mantinha `CORE-Updater.dll` aberto dentro da pasta de instalação. Esse arquivo passou a ser ignorado com segurança durante a substituição, junto com os DLLs de runtime.\n- A falha que fazia o atualizador restaurar o backup e deixar o CORE na versão anterior foi eliminada.\n- Rodapé da interface: o texto fixo `v3` foi substituído pela versão real instalada (por exemplo, `v3.1.5`).\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.\n- Teste real com `clrjit.dll` e `CORE-Updater.dll` travados: atualização concluída e arquivos do aplicativo substituídos.",
+    "notes":  "# CORE V3 — versão 3.1.6\n\nAdição do link de compra do Core Plus.\n\n## Novidades\n\n- Botão **Comprar Core Plus** na aba Conta, dentro do card “Plano ativo”, mantendo o layout atual.\n- Ao clicar, o navegador abre a autorização do Discord; após autorizar a conta, o fluxo existente do backend direciona ao Mercado Livre para a compra.\n- O parâmetro `state` da autorização passa a ser gerado de forma aleatória e segura a cada clique, sem valor fixo ou vazio.\n\n## Observação\n\nNenhuma alteração no login Discord, na verificação de cargos, no pagamento, no backend ou no redirecionamento existente para o Mercado Livre.\n\n## Verificação\n\n- Build Release: 0 erros.\n- Testes automatizados: 148 aprovados, 0 falhas.",
     "complete":  true,
-    "generated_at":  "2026-12-14T04:42:23.8607376Z"
+    "generated_at":  "2026-12-15T00:39:28.0590432Z"
 }
