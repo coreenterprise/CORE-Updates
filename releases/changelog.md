@@ -1,30 +1,33 @@
-# CORE 3.1.5
+# CORE 3.1.6
 
-Data: 2026-12-14
+Data: 2026-12-15
 
 ## Novidades e correções
 
-# CORE V3 — versão 3.1.5
+# CORE V3 — versão 3.1.6
 
-Correção definitiva da atualização automática.
+Adição do link de compra do Core Plus.
 
-## Correções
+## Novidades
 
-- O atualizador também mantinha `CORE-Updater.dll` aberto dentro da pasta de instalação. Esse arquivo passou a ser ignorado com segurança durante a substituição, junto com os DLLs de runtime.
-- A falha que fazia o atualizador restaurar o backup e deixar o CORE na versão anterior foi eliminada.
-- Rodapé da interface: o texto fixo `v3` foi substituído pela versão real instalada (por exemplo, `v3.1.5`).
+- Botão **Comprar Core Plus** na aba Conta, dentro do card “Plano ativo”, mantendo o layout atual.
+- Ao clicar, o navegador abre a autorização do Discord; após autorizar a conta, o fluxo existente do backend direciona ao Mercado Livre para a compra.
+- O parâmetro `state` da autorização passa a ser gerado de forma aleatória e segura a cada clique, sem valor fixo ou vazio.
+
+## Observação
+
+Nenhuma alteração no login Discord, na verificação de cargos, no pagamento, no backend ou no redirecionamento existente para o Mercado Livre.
 
 ## Verificação
 
 - Build Release: 0 erros.
 - Testes automatizados: 148 aprovados, 0 falhas.
-- Teste real com `clrjit.dll` e `CORE-Updater.dll` travados: atualização concluída e arquivos do aplicativo substituídos.
 
 ## Arquivos
 
 | Arquivo | Tamanho | SHA-256 |
 |---|---:|---|
-| CORE-3.1.5-win-x64.zip | 73148185 bytes | `c01707c65c38e0560e413110a3fde8cee63cd793add6484be4fa542b337b11c3` || CORE-Setup-3.1.5.exe | 216829401 bytes | `6edcdacd0d6bb1cf5b9705a0570bb8b5d938aa2dd062cb5c8b2fdc34c2ed316d` |
+| CORE-3.1.6-win-x64.zip | 73148578 bytes | `ebeaf51f7ccb752351b3890ae584cbe11f1c9e0eb5b0635cc154c436bf5136c6` || CORE-Setup-3.1.6.exe | 216833497 bytes | `473770de3370fa43e37bc9a0ac4102b6c470557de4aeb1db7307f40a3bff3915` |
 
 ## Instalação
 
