@@ -1,29 +1,29 @@
 {
     "product":  "CORE",
-    "version":  "4.0.0",
+    "version":  "4.0.1",
     "channel":  "stable",
-    "releaseDate":  "2026-12-23",
-    "description":  "Atualização do CORE 4.0.0",
-    "release_url":  "https://github.com/coreenterprise/CORE-Updates/releases/tag/v4.0.0",
-    "download_url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v4.0.0/CORE-4.0.0-win-x64.zip",
-    "sha256":  "a786b9650b82071916774ad5569f4b8fc87bb7f40a80848c5a9ccd4cade19399",
-    "notes":  "# CORE 4.0.0 — grande atualização\n**Atualização disponível | 23/12/2026**\n\n## Novidades\n\n- **Nova interface:** visual completo repaginado com tema preto, grafite e vermelho, cartões de vidro, barra de título própria, fundo vetorial e transições suaves.\n- **Nova Dashboard:** anéis de uso de CPU e GPU, gráficos em tempo real, barras de memória e disco, gráfico de rede, boas-vindas com resumo do PC e atalhos para Otimizações e Limpeza.\n- **Área Jogos no CORE PLUS:** 15 jogos com capas próprias e os presets Normal, Básico, Desempenho Máximo e Potato, com aplicação real, detecção do perfil aplicado, backup e restauração.\n- **Red Dead Redemption 2:** painel dedicado com ajustes adaptados ao hardware do seu PC, quatro perfis gráficos e restauração do arquivo original do jogo.\n- **Jogos com anti-cheat protegidos:** nenhum arquivo do jogo é alterado; o CORE aplica apenas ajustes seguros e mostra orientações.\n- **Seção CORE PLUS:** Overlay de FPS, Modo Jogo Automático, Segundo Plano Inteligente, Debloat Avançado e Jogos reunidos em um só grupo do menu.\n- **Overlay de FPS reformulado:** visual novo, opção de iniciar junto com o CORE, FPS na barra de tarefas e leitura corrigida em mais jogos.\n- **Abertura animada:** nova animação com a logo CORE, além de opções para desligar a animação e para fechar o CORE completamente ao clicar em X.\n\n## Melhorias\n\n- Interface mais limpa, com menos informações repetidas, menu organizado por grupos e navegação mais fluida.\n- Aviso padronizado de recurso CORE PLUS e bloqueio real das funções Plus para usuários Basic.\n- Perfil do Discord passa a preencher nome e foto no CORE, e o botão de compra fica oculto para quem já é Plus.\n- Histórico dos gráficos da Dashboard preservado ao navegar entre as páginas.\n- Monitor da barra de tarefas mais organizado, com faixa em duas linhas e FPS exclusivo para o CORE PLUS.\n- Busca rápida atualizada com a nova página Jogos e novo acabamento dos ícones do instalador.\n\n## Correções\n\n- Corrigido o uso de GPU que aparecia zerado em alguns computadores.\n- Corrigido o contador de FPS em jogos que antes ficavam sem leitura.\n- Corrigido o overlay de FPS que podia roubar o foco ou sair do topo da tela.\n- Corrigidos os gráficos da Dashboard que podiam sair do tamanho ou do lugar.\n- Corrigido o monitor da barra de tarefas que podia aparecer sobre jogos em tela cheia.\n- Corrigido o bloqueio do Debloat e das demais funções CORE PLUS para usuários Basic.\n- Corrigida a rolagem da lista de presets e a detecção do perfil aplicado nos jogos.\n- Removido o perfil duplicado do menu lateral; o perfil do cabeçalho abre a tela Conta.\n\n## Já tem o CORE instalado?\n\nAtualize diretamente pelo próprio CORE, usando o sistema integrado. Não é necessário baixar o instalador manualmente.\n\n## Links oficiais\n\n- Site oficial: https://coreenterprise.github.io/core-website/\n- Projeto CORE no GitHub: https://github.com/coreenterprise/CORE-Updates\n\n**CORE — Desempenho, controle e otimização.**",
+    "releaseDate":  "2026-12-24",
+    "description":  "Atualização do CORE 4.0.1",
+    "release_url":  "https://github.com/coreenterprise/CORE-Updates/releases/tag/v4.0.1",
+    "download_url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v4.0.1/CORE-4.0.1-win-x64.zip",
+    "sha256":  "ed57dd91f7ecc4d3379c8b167e2a5ec7780917055c1cc7e77f05eabcfaac915a",
+    "notes":  "# CORE 4.0.1 — correção de bugs\n**Atualização disponível | 24/12/2026**\n\n## Correções\n\n- Corrigida a animação de abertura: agora ela termina completamente antes de o CORE abrir, evitando que a janela principal apareça junto com a animação.\n\n## Já tem o CORE instalado?\n\nAtualize diretamente pelo próprio CORE, usando o sistema integrado. Não é necessário baixar o instalador manualmente.\n\n## Links oficiais\n\n- Site oficial: https://coreenterprise.github.io/core-website/\n- Projeto CORE no GitHub: https://github.com/coreenterprise/CORE-Updates\n\n**CORE - Desempenho, controle e otimização.**",
     "compatibility":  "Windows 10/11 (x64)",
     "mandatory":  false,
-    "size":  81498789,
+    "size":  81498563,
     "assets":  [
                    {
-                       "name":  "CORE-4.0.0-win-x64.zip",
-                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v4.0.0/CORE-4.0.0-win-x64.zip",
-                       "sha256":  "a786b9650b82071916774ad5569f4b8fc87bb7f40a80848c5a9ccd4cade19399",
-                       "size":  81498789,
+                       "name":  "CORE-4.0.1-win-x64.zip",
+                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v4.0.1/CORE-4.0.1-win-x64.zip",
+                       "sha256":  "ed57dd91f7ecc4d3379c8b167e2a5ec7780917055c1cc7e77f05eabcfaac915a",
+                       "size":  81498563,
                        "kind":  "package"
                    },
                    {
-                       "name":  "CORE-Setup-4.0.0.exe",
-                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v4.0.0/CORE-Setup-4.0.0.exe",
-                       "sha256":  "917d8fc29d787a5bb9fb46201d073bd3cabb04caa6f864e0e01b53df2aa3ddbd",
-                       "size":  225161555,
+                       "name":  "CORE-Setup-4.0.1.exe",
+                       "url":  "https://github.com/coreenterprise/CORE-Updates/releases/download/v4.0.1/CORE-Setup-4.0.1.exe",
+                       "sha256":  "8ea2b54e428b12d37246ba32dfb2236d3b45f8b16e8798221822976474860018",
+                       "size":  225168211,
                        "kind":  "installer"
                    }
                ]

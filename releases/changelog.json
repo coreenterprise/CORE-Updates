@@ -1,40 +1,21 @@
 {
     "product":  "CORE",
-    "version":  "4.0.0",
-    "previous_version":  "3.1.6",
-    "release_date":  "2026-12-23",
+    "version":  "4.0.1",
+    "previous_version":  "4.0.0",
+    "release_date":  "2026-12-24",
     "added":  [
-                  "Nova interface: visual completo repaginado com tema preto, grafite e vermelho, cartões de vidro, barra de título própria, fundo vetorial e transições suaves.",
-                  "Nova Dashboard: anéis de uso de CPU e GPU, gráficos em tempo real, barras de memória e disco, gráfico de rede, boas-vindas com resumo do PC e atalhos para Otimizações e Limpeza.",
-                  "Área Jogos no CORE PLUS: 15 jogos com capas próprias e os presets Normal, Básico, Desempenho Máximo e Potato, com aplicação real, detecção do perfil aplicado, backup e restauração.",
-                  "Red Dead Redemption 2: painel dedicado com ajustes adaptados ao hardware do seu PC, quatro perfis gráficos e restauração do arquivo original do jogo.",
-                  "Jogos com anti-cheat protegidos: nenhum arquivo do jogo é alterado; o CORE aplica apenas ajustes seguros e mostra orientações.",
-                  "Seção CORE PLUS: Overlay de FPS, Modo Jogo Automático, Segundo Plano Inteligente, Debloat Avançado e Jogos reunidos em um só grupo do menu.",
-                  "Overlay de FPS reformulado: visual novo, opção de iniciar junto com o CORE, FPS na barra de tarefas e leitura corrigida em mais jogos.",
-                  "Abertura animada: nova animação com a logo CORE, além de opções para desligar a animação e para fechar o CORE completamente ao clicar em X."
+
               ],
     "fixed":  [
-                  "Corrigido o uso de GPU que aparecia zerado em alguns computadores.",
-                  "Corrigido o contador de FPS em jogos que antes ficavam sem leitura.",
-                  "Corrigido o overlay de FPS que podia roubar o foco ou sair do topo da tela.",
-                  "Corrigidos os gráficos da Dashboard que podiam sair do tamanho ou do lugar.",
-                  "Corrigido o monitor da barra de tarefas que podia aparecer sobre jogos em tela cheia.",
-                  "Corrigido o bloqueio do Debloat e das demais funções CORE PLUS para usuários Basic.",
-                  "Corrigida a rolagem da lista de presets e a detecção do perfil aplicado nos jogos.",
-                  "Removido o perfil duplicado do menu lateral; o perfil do cabeçalho abre a tela Conta."
+                  "Corrigida a animação de abertura: agora ela termina completamente antes de o CORE abrir, evitando que a janela principal apareça junto com a animação."
               ],
     "improved":  [
-                     "Interface mais limpa, com menos informações repetidas, menu organizado por grupos e navegação mais fluida.",
-                     "Aviso padronizado de recurso CORE PLUS e bloqueio real das funções Plus para usuários Basic.",
-                     "Perfil do Discord passa a preencher nome e foto no CORE, e o botão de compra fica oculto para quem já é Plus.",
-                     "Histórico dos gráficos da Dashboard preservado ao navegar entre as páginas.",
-                     "Monitor da barra de tarefas mais organizado, com faixa em duas linhas e FPS exclusivo para o CORE PLUS.",
-                     "Busca rápida atualizada com a nova página Jogos e novo acabamento dos ícones do instalador."
+
                  ],
     "other":  [
 
               ],
-    "notes":  "# CORE 4.0.0 — grande atualização\n**Atualização disponível | 23/12/2026**\n\n## Novidades\n\n- **Nova interface:** visual completo repaginado com tema preto, grafite e vermelho, cartões de vidro, barra de título própria, fundo vetorial e transições suaves.\n- **Nova Dashboard:** anéis de uso de CPU e GPU, gráficos em tempo real, barras de memória e disco, gráfico de rede, boas-vindas com resumo do PC e atalhos para Otimizações e Limpeza.\n- **Área Jogos no CORE PLUS:** 15 jogos com capas próprias e os presets Normal, Básico, Desempenho Máximo e Potato, com aplicação real, detecção do perfil aplicado, backup e restauração.\n- **Red Dead Redemption 2:** painel dedicado com ajustes adaptados ao hardware do seu PC, quatro perfis gráficos e restauração do arquivo original do jogo.\n- **Jogos com anti-cheat protegidos:** nenhum arquivo do jogo é alterado; o CORE aplica apenas ajustes seguros e mostra orientações.\n- **Seção CORE PLUS:** Overlay de FPS, Modo Jogo Automático, Segundo Plano Inteligente, Debloat Avançado e Jogos reunidos em um só grupo do menu.\n- **Overlay de FPS reformulado:** visual novo, opção de iniciar junto com o CORE, FPS na barra de tarefas e leitura corrigida em mais jogos.\n- **Abertura animada:** nova animação com a logo CORE, além de opções para desligar a animação e para fechar o CORE completamente ao clicar em X.\n\n## Melhorias\n\n- Interface mais limpa, com menos informações repetidas, menu organizado por grupos e navegação mais fluida.\n- Aviso padronizado de recurso CORE PLUS e bloqueio real das funções Plus para usuários Basic.\n- Perfil do Discord passa a preencher nome e foto no CORE, e o botão de compra fica oculto para quem já é Plus.\n- Histórico dos gráficos da Dashboard preservado ao navegar entre as páginas.\n- Monitor da barra de tarefas mais organizado, com faixa em duas linhas e FPS exclusivo para o CORE PLUS.\n- Busca rápida atualizada com a nova página Jogos e novo acabamento dos ícones do instalador.\n\n## Correções\n\n- Corrigido o uso de GPU que aparecia zerado em alguns computadores.\n- Corrigido o contador de FPS em jogos que antes ficavam sem leitura.\n- Corrigido o overlay de FPS que podia roubar o foco ou sair do topo da tela.\n- Corrigidos os gráficos da Dashboard que podiam sair do tamanho ou do lugar.\n- Corrigido o monitor da barra de tarefas que podia aparecer sobre jogos em tela cheia.\n- Corrigido o bloqueio do Debloat e das demais funções CORE PLUS para usuários Basic.\n- Corrigida a rolagem da lista de presets e a detecção do perfil aplicado nos jogos.\n- Removido o perfil duplicado do menu lateral; o perfil do cabeçalho abre a tela Conta.\n\n## Já tem o CORE instalado?\n\nAtualize diretamente pelo próprio CORE, usando o sistema integrado. Não é necessário baixar o instalador manualmente.\n\n## Links oficiais\n\n- Site oficial: https://coreenterprise.github.io/core-website/\n- Projeto CORE no GitHub: https://github.com/coreenterprise/CORE-Updates\n\n**CORE — Desempenho, controle e otimização.**",
+    "notes":  "# CORE 4.0.1 — correção de bugs\n**Atualização disponível | 24/12/2026**\n\n## Correções\n\n- Corrigida a animação de abertura: agora ela termina completamente antes de o CORE abrir, evitando que a janela principal apareça junto com a animação.\n\n## Já tem o CORE instalado?\n\nAtualize diretamente pelo próprio CORE, usando o sistema integrado. Não é necessário baixar o instalador manualmente.\n\n## Links oficiais\n\n- Site oficial: https://coreenterprise.github.io/core-website/\n- Projeto CORE no GitHub: https://github.com/coreenterprise/CORE-Updates\n\n**CORE - Desempenho, controle e otimização.**",
     "complete":  true,
-    "generated_at":  "2026-12-24T02:54:18.0322329Z"
+    "generated_at":  "2026-12-24T03:47:26.6129984Z"
 }

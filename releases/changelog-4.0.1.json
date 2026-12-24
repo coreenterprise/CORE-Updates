@@ -1,0 +1,21 @@
+{
+    "product":  "CORE",
+    "version":  "4.0.1",
+    "previous_version":  "4.0.0",
+    "release_date":  "2026-12-24",
+    "added":  [
+
+              ],
+    "fixed":  [
+                  "Corrigida a animação de abertura: agora ela termina completamente antes de o CORE abrir, evitando que a janela principal apareça junto com a animação."
+              ],
+    "improved":  [
+
+                 ],
+    "other":  [
+
+              ],
+    "notes":  "# CORE 4.0.1 — correção de bugs\n**Atualização disponível | 24/12/2026**\n\n## Correções\n\n- Corrigida a animação de abertura: agora ela termina completamente antes de o CORE abrir, evitando que a janela principal apareça junto com a animação.\n\n## Já tem o CORE instalado?\n\nAtualize diretamente pelo próprio CORE, usando o sistema integrado. Não é necessário baixar o instalador manualmente.\n\n## Links oficiais\n\n- Site oficial: https://coreenterprise.github.io/core-website/\n- Projeto CORE no GitHub: https://github.com/coreenterprise/CORE-Updates\n\n**CORE - Desempenho, controle e otimização.**",
+    "complete":  true,
+    "generated_at":  "2026-12-24T03:47:26.6129984Z"
+}

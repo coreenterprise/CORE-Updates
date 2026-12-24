@@ -5,11 +5,11 @@ documentação e pacotes compilados. Nenhum código-fonte do CORE é publicado n
 
 ## Versão mais recente
 
-- Versão: **4.0.0**
-- Data: **2026-12-23**
+- Versão: **4.0.1**
+- Data: **2026-12-24**
 - Manifesto: `manifest.json`
-- Download: `releases/download/v4.0.0/CORE-4.0.0-win-x64.zip`
-- SHA-256: `a786b9650b82071916774ad5569f4b8fc87bb7f40a80848c5a9ccd4cade19399`
+- Download: `releases/download/v4.0.1/CORE-4.0.1-win-x64.zip`
+- SHA-256: `ed57dd91f7ecc4d3379c8b167e2a5ec7780917055c1cc7e77f05eabcfaac915a`
 
 ## Como funciona
 
