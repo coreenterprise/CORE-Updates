@@ -164,13 +164,19 @@ jobs:
               return;
             }
 
-            // Marca como notificada somente após envio bem-sucedido.
+            // Marca como notificada somente apos envio bem-sucedido.
+            // Em repositorios com regra de PR na main, a falha ao gravar o marcador
+            // nao deve transformar um envio ja concluido em erro do workflow.
             const marker = JSON.stringify({ version, tag, notified_at: new Date().toISOString() });
-            await github.rest.repos.createOrUpdateFileContents({
-              ...repo,
-              path: markerPath,
-              message: `Marca notificação Discord de ${tag} como enviada`,
-              content: Buffer.from(marker).toString('base64'),
-              branch: 'main'
-            });
-            core.info(`Notificação de ${tag} enviada ao Discord com sucesso. ID da mensagem: ${response.id}`);
+            try {
+              await github.rest.repos.createOrUpdateFileContents({
+                ...repo,
+                path: markerPath,
+                message: `Marca notificacao Discord de ${tag} como enviada`,
+                content: Buffer.from(marker).toString('base64'),
+                branch: 'main'
+              });
+            } catch (error) {
+              core.warning(`Notificacao enviada, mas o marcador ${markerPath} nao foi gravado: ${error.message}`);
+            }
+            core.info(`Notificacao de ${tag} enviada ao Discord com sucesso. ID da mensagem: ${response.id}`);
