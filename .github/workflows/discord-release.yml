@@ -122,6 +122,23 @@ jobs:
               ? `De ${previous} para **${version}**`
               : `Versão **${version}**`;
 
+            // Prints opcionais da versao (releases/media/<versao>/*.png).
+            const rawBase = `https://raw.githubusercontent.com/${context.repo.owner}/${context.repo.repo}/main`;
+            const imageEmbeds = [];
+            const mediaImages = [
+              { file: 'dashboard.png', title: 'Nova Dashboard' },
+              { file: 'jogos.png', title: 'CORE PLUS - Jogos' }
+            ];
+            for (const media of mediaImages) {
+              const mediaPath = `releases/media/${version}/${media.file}`;
+              try {
+                await github.rest.repos.getContent({ ...repo, path: mediaPath });
+                imageEmbeds.push({ title: media.title, color: 0xFF1728, image: { url: `${rawBase}/${mediaPath}` } });
+              } catch (error) {
+                if (error.status !== 404) throw error;
+              }
+            }
+
             const payload = {
               content: '@everyone 🚀 **NOVA ATUALIZAÇÃO DO CORE!**',
               allowed_mentions: { parse: ['everyone'], users: [], roles: [] },
@@ -134,6 +151,8 @@ jobs:
                 timestamp: new Date().toISOString()
               }]
             };
+
+            payload.embeds.push(...imageEmbeds);
 
             const response = await fetch(webhook, {
               method: 'POST',
